@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Graduate Researcher in Autonomous Systems
+subtitle: Researcher & Engineer in Autonomous Systems
 
 profile:
   align: right
@@ -14,7 +14,9 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-I am a fifth-year Ph.D. student in the [Aeronautics & Astronautics Department at the University of Washington](https://www.aa.washington.edu/), working with the [Autonomous Controls Laboratory](https://uwacl.com/) under Dr. Behçet Açıkmeşe. My research interests are divided between developing practical, real-time numerical algorithms and applying them to relevant real-world scenarios in aerospace engineering and, more broadly, in autonomous systems. Some of my focus areas include:
+I am currently a GNC engineer working at [Starfish Space](https://www.starfishspace.com/) on guidance techniques for satellite rendezvous, docking and servicing, and am formerly a Ph.D. candidate (graduated) with the [Aeronautics & Astronautics Department at the University of Washington](https://www.aa.washington.edu/) [Autonomous Controls Laboratory](https://uwacl.com/) working under Dr. Behçet Açıkmeşe (now at UC Berkeley).
+
+My doctoral research concerned developing real-time numerical algorithms and applying them to relevant problems in autonomous systems. Some of my core focus areas included:
 
 * **Convex Optimization** *(Convex Approximation Methods, Sequential Convex Programming)*
 * **Real-Time Trajectory Optimization** 
@@ -24,10 +26,28 @@ I am a fifth-year Ph.D. student in the [Aeronautics & Astronautics Department at
     * **Spaceflight:** Powered Descent Guidance, Relative Orbital Maneuvers
     * **Aeronautics:** Multirotors, eVTOLs
 
-Academically, I graduated *Summa Cum Laude* from the University of Florida with a B.S. in Aerospace Engineering (2020), and am the recipient of both the NSF GRFP and ARCS fellowships for graduate research. My internship experience is divided between [NASA](https://www.nasa.gov/) as a [Pathways Co-Op](https://www.nasa.gov/careers/pathways/) (6x), [Blue Origin](https://www.blueorigin.com/) (2x), and [Mitsubishi Electric Research Laboratories](https://www.merl.com/) (1x). Have a look through my website to learn more!
+I also graduated *Summa Cum Laude* from the University of Florida with a B.S. in Aerospace Engineering (2020), and am the recipient of both the NSF GRFP and ARCS fellowships for graduate research. My internship experience is divided between [NASA](https://www.nasa.gov/) as a [Pathways Co-Op](https://www.nasa.gov/careers/pathways/) (6x), [Blue Origin](https://www.blueorigin.com/) (2x), and [Mitsubishi Electric Research Laboratories](https://www.merl.com/) (1x). Have a look through my website to learn more!
 <br/><br/>
 
-## Research Showcase
+## Dissertation Slides
+My Ph.D. dissertation is hosted on the UW digital library at [this link](https://digital.lib.washington.edu/researchworks/items/2177965d-22f5-4d20-b698-7f2aca4b72c4). Below are my defense slides.
+
+<div style="position: relative; width: 100%; aspect-ratio: 16 / 9;">
+  <iframe
+    src="https://bucknercsamuel.github.io/DefenseSlides/?controls=true&amp;history=false"
+    title="Samuel Buckner's Ph.D. defense slides"
+    style="position: absolute; inset: 0; width: 100%; height: 100%; border: 1px solid rgba(128, 128, 128, 0.4); border-radius: 6px;"
+    loading="lazy"
+    allow="autoplay; fullscreen"
+    allowfullscreen
+  ></iframe>
+</div>
+<p style="text-align: center; font-size: 80%; margin-top: 0.5rem;">
+  Use the on-screen arrows, or click the slides and use your arrow keys (F for full screen). You can also <a href="https://bucknercsamuel.github.io/DefenseSlides/" target="_blank" rel="noopener">open them in a new tab</a>.
+</p>
+
+
+## Ph.D. Research Showcase
 
 {% include research_card.liquid
     title="CI-SCvx: Contact-Implicit Successive Convexification"

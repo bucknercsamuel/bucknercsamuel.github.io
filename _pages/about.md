@@ -14,9 +14,9 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-I am currently a GNC engineer working at [Starfish Space](https://www.starfishspace.com/) on guidance techniques for satellite rendezvous, docking and servicing, and am formerly a Ph.D. candidate (graduated) with the [Aeronautics & Astronautics Department at the University of Washington](https://www.aa.washington.edu/) [Autonomous Controls Laboratory](https://uwacl.com/) working under Dr. Behçet Açıkmeşe (now at UC Berkeley).
+I am currently a GNC engineer working at [Starfish Space](https://www.starfishspace.com/) on guidance techniques for satellite rendezvous, docking and servicing, and am formerly a Ph.D. candidate (graduated) with the [UW Aeronautics & Astronautics Department](https://www.aa.washington.edu/) working under Dr. Behçet Açıkmeşe (now at UC Berkeley) in the [Autonomous Controls Laboratory](https://uwacl.com/).
 
-My doctoral research concerned developing real-time numerical algorithms and applying them to relevant problems in autonomous systems. Some of my core focus areas included:
+My doctoral research addressed the development of real-time numerical algorithms applied to relevant problems in autonomous systems. Some of my core focus areas included:
 
 * **Convex Optimization** *(Convex Approximation Methods, Sequential Convex Programming)*
 * **Real-Time Trajectory Optimization** 

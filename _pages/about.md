@@ -45,7 +45,7 @@ My Ph.D. dissertation is hosted on the UW digital library at [this link](https:/
 <p style="text-align: center; font-size: 80%; margin-top: 0.5rem;">
   Use the on-screen arrows, or click the slides and use your arrow keys (F for full screen). You can also <a href="https://bucknercsamuel.github.io/DefenseSlides/" target="_blank" rel="noopener">open them in a new tab</a>.
 </p>
-
+<br/><br/>
 
 ## Ph.D. Research Showcase
 
